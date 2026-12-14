@@ -4,7 +4,7 @@
 
 You are the conductor of the Noturno 7, a night train that crosses the Alagado on stilts, from Porto Seco to Cabo Velho. The flooded ground cannot bear standing weight, so the train never stops. Seven nights, the same passengers. Between one station and the next, some of them vanish. Some come back: same face, same name, same ticket. They know everything written about them. They remember nothing they lived.
 
-> The game is in **Brazilian Portuguese**.
+> The game plays in **English** or **Brazilian Portuguese**. The first time, it follows your system language; switch it anytime in Options.
 
 ![Celeste, the first passenger, at the conductor's desk, with her ticket and the questions on the side](fotos/the-first-passenger.jpg)
 
@@ -14,9 +14,9 @@ On sale on **[itch.io](https://patossaur.itch.io/last-stop)**, for Windows and M
 
 | You pay | You get |
 |---|---|
-| **$5** | the game, version 1.0, for Windows 10 and 11 (64-bit) and macOS 12 or newer |
+| **$5** | the game, version 1.1, in English and Brazilian Portuguese, for Windows 10 and 11 (64-bit) and macOS 12 or newer |
 | **$7.90** | the game, the 37 illustrations, the logo, the 6 music tracks, the 65 sound effects and the 7 3D models |
-| **$29.90** | all of that and the full Unity 6 project |
+| **$29.90** | all of that and the full Unity 6 project, with the script in both languages |
 
 <a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 

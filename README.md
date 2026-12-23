@@ -8,29 +8,15 @@ You are the conductor of the Noturno 7, a night train that crosses the Alagado o
 
 ![Celeste, the first passenger, at the conductor's desk, with her ticket and the questions on the side](fotos/the-first-passenger.jpg)
 
-## Buy
+## In development
 
-On sale on **[itch.io](https://patossaur.itch.io/last-stop)**, for Windows and Mac.
+LAST STOP is back in development. It is not for sale right now, and there is nothing to download for the moment.
 
-| You pay | You get |
-|---|---|
-| **$5** | the game, version 1.1, in English and Brazilian Portuguese, for Windows 10 and 11 (64-bit) and macOS 12 or newer |
-| **$7.90** | the game, the 37 illustrations, the logo, the 6 music tracks, the 65 sound effects and the 7 3D models |
-| **$29.90** | all of that and the full Unity 6 project, with the script in both languages |
+If you like the project, you can support the developer on **[itch.io](https://patossaur.itch.io/last-stop)**. The suggested value is $5 and it is completely optional. It is a way to support the work, not a purchase: it does not unlock a download.
 
-<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
 
-The soundtrack is free, apart from the game: **[LAST STOP · free soundtrack](https://patossaur.itch.io/last-stop-soundtrack)**, one waltz that loses a few notes every night.
-
-### Windows
-1. Download the zip from itch.io, unzip the folder and open **LAST STOP.exe**. There is no installer.
-2. If you see **"Windows protected your PC"**, click **More info › Run anyway**. The warning appears because the game doesn't carry a paid publisher certificate.
-
-To uninstall, delete the folder.
-
-### macOS
-1. Download the zip from itch.io, double-click it and open **LAST STOP**. It runs on Apple chips and on Intel.
-2. The first time, the Mac says it can't verify the developer. Click **OK**, go to **System Settings › Privacy & Security**, scroll down to the LAST STOP notice and click **Open Anyway**. From then on it opens straight away.
+The soundtrack is free: **[LAST STOP · free soundtrack](https://patossaur.itch.io/last-stop-soundtrack)**, one waltz that loses a few notes every night.
 
 ## How to play
 

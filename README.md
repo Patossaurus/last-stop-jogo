@@ -10,9 +10,9 @@ You are the conductor of the Noturno 7, a night train that crosses the Alagado o
 
 ## In development
 
-LAST STOP is back in development. It is not for sale right now, and there is nothing to download for the moment.
+LAST STOP is back in development. It is not for sale right now, and the game has no download for the moment.
 
-If you like the project, you can support the developer on **[itch.io](https://patossaur.itch.io/last-stop)**. The suggested value is $5 and it is completely optional. It is a way to support the work, not a purchase: it does not unlock a download.
+If you like the project, you can support the developer on **[itch.io](https://patossaur.itch.io/last-stop)**. The suggested value is $5 and it is completely optional. It is a way to support the work, not a purchase: it does not include the game.
 
 <a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
 
